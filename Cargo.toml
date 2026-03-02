@@ -4,6 +4,11 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+eframe = "0.33.3"
+egui = "0.33.3"
+egui-async = "0.3.4"
+indicatif = "0.18.4"
+rfd = "0.17.2"
 sqlx = { version = "0.8.6", features = ["runtime-tokio", "sqlite"] }
 thiserror = "2.0.18"
 tokio = { version = "1.49.0", features = ["full"] }
